@@ -6,7 +6,7 @@
 
  Licença:mit
 <br>
- Ano d criação:2025
+ Ano de criação:2025
 
 
 <br>
@@ -16,6 +16,9 @@
 <p> música: the games </p>
 
 <hr>
+
+
+
 
 <h2> informações das versão</h2>
  Tester 1.1
